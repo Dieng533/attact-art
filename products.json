@@ -1,0 +1,100 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Robe Africaine Élégante",
+      "category": "habits",
+      "price": 58950,
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop",
+      "description": "Robe africaine élégante inspirée des traditions sénégalaises"
+    },
+    {
+      "id": 2,
+      "name": "Sac à Main Cuir Artisanal",
+      "category": "accessoires",
+      "price": 85150,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
+      "description": "Sac à main en cuir artisanal sénégalais de qualité supérieure"
+    },
+    {
+      "id": 3,
+      "name": "Fourneau Électrique 4 Feux",
+      "category": "electromenagers",
+      "price": 196500,
+      "image": "https://images.unsplash.com/photo-1581578731548-c6a0c3f2fcc0?w=400&h=400&fit=crop",
+      "description": "Fourneau électrique moderne avec 4 feux et plaque vitrocéramique"
+    },
+    {
+      "id": 4,
+      "name": "Boubou Homme Traditionnel",
+      "category": "habits",
+      "price": 131000,
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+      "description": "Boubou traditionnel sénégalais pour les occasions spéciales"
+    },
+    {
+      "id": 5,
+      "name": "Montre Connectée",
+      "category": "accessoires",
+      "price": 104800,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
+      "description": "Montre connectée avec suivi de fitness et notifications"
+    },
+    {
+      "id": 6,
+      "name": "Micro-ondes 25L",
+      "category": "electromenagers",
+      "price": 98250,
+      "image": "https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=400&fit=crop",
+      "description": "Micro-ondes compact avec 25L de capacité et 6 niveaux de puissance"
+    },
+    {
+      "id": 7,
+      "name": "Pull en Coton Bio",
+      "category": "habits",
+      "price": 78600,
+      "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=400&fit=crop",
+      "description": "Pull en coton bio doux et respirant, idéal pour le climat sénégalais"
+    },
+    {
+      "id": 8,
+      "name": "Écharpe Wax Africain",
+      "category": "accessoires",
+      "price": 32750,
+      "image": "https://images.unsplash.com/photo-1601925260369-5b1b3b3b3b3b?w=400&h=400&fit=crop",
+      "description": "Écharpe en tissu wax aux motifs africains traditionnels"
+    },
+    {
+      "id": 9,
+      "name": "Lave-linge 8kg",
+      "category": "electromenagers",
+      "price": 294750,
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=400&fit=crop",
+      "description": "Lave-linge haute efficacité avec 8kg de capacité"
+    },
+    {
+      "id": 10,
+      "name": "Jeans Slim Fit",
+      "category": "habits",
+      "price": 52400,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=400&fit=crop",
+      "description": "Jeans slim fit en denim stretch confortable"
+    },
+    {
+      "id": 11,
+      "name": "Ceinture Cuir Noir",
+      "category": "accessoires",
+      "price": 26200,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
+      "description": "Ceinture en cuir noir véritable avec boucle métallique"
+    },
+    {
+      "id": 12,
+      "name": "Réfrigérateur 300L",
+      "category": "electromenagers",
+      "price": 393000,
+      "image": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=400&h=400&fit=crop",
+      "description": "Réfrigérateur combiné 300L avec congélateur"
+    }
+  ]
+}
